@@ -1,0 +1,296 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#141e30,#243b55);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px 0;
+}
+
+/* Common Boxes */
+
+.container,
+
+.dashboard,
+.post-box,
+.post{
+    background:#1f2937;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+/* Login & Register */
+
+.container{
+    width:420px;
+    padding:35px;
+}
+
+.container h1,
+.container h2{
+    color:white;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    background:#2d3748;
+    border:1px solid #4a5568;
+    border-radius:10px;
+    color:white;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#8b5cf6;
+    box-shadow:0 0 10px rgba(139,92,246,.4);
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#8b5cf6;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#7c3aed;
+    transform:translateY(-2px);
+}
+
+a{
+    text-decoration:none;
+    color:#8b5cf6;
+}
+
+p{
+    color:#ddd;
+    text-align:center;
+    margin-top:15px;
+}
+
+/* Dashboard */
+
+.dashboard{
+    width:500px;
+    padding:40px;
+    text-align:center;
+}
+
+.dashboard h2{
+    color:white;
+    margin-bottom:25px;
+}
+
+.dashboard a{
+    display:block;
+    margin:15px 0;
+}
+
+/* Create Post */
+
+.post-box{
+    width:700px;
+    padding:30px;
+}
+
+.post-box h2{
+    color:white;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* View Posts */
+
+.posts{
+    width:1000px;
+}
+
+.post{
+    padding:25px;
+}
+
+.post h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+.post p{
+    text-align:left;
+}
+
+/* Search Form */
+
+.posts form{
+    display:flex;
+    gap:15px;
+    margin:20px 0;
+}
+
+.posts form input{
+    flex:1;
+}
+
+.posts form button{
+    width:170px;
+}
+
+/* Table */
+
+.posts table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.posts table th{
+    background:#8b5cf6;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+.posts table td{
+    background:#2d3748;
+    color:white;
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #444;
+}
+
+.posts table tr:hover td{
+    background:#374151;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:6px;
+    color:white;
+    margin:2px;
+    font-size:14px;
+}
+
+.edit{
+    background:#22c55e;
+}
+
+.edit:hover{
+    background:#16a34a;
+}
+
+.delete{
+    background:#ef4444;
+}
+
+.delete:hover{
+    background:#dc2626;
+}
+
+/* Pagination */
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin-top:25px;
+}
+
+.pagination a{
+    width:40px;
+    height:40px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#8b5cf6;
+    color:white;
+    border-radius:50%;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.pagination a:hover{
+    background:#7c3aed;
+    transform:scale(1.1);
+}
+
+.pagination a.active{
+    background:#22c55e;
+}
+
+/* Error */
+
+.error{
+    background:#ffebee;
+    color:#c62828;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#8b5cf6;
+    border-radius:10px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.posts,
+.post-box,
+.dashboard,
+.container{
+    width:95%;
+}
+
+form{
+    flex-direction:column;
+}
+
+form button{
+    width:100%;
+}
+
+.posts table{
+    display:block;
+    overflow-x:auto;
+}
+
+}
